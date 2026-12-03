@@ -1,0 +1,10 @@
+Slot 48 experimental result
+Final test accuracy: 68.14%
+
+Accuracy versus SNR:
+ -5 dB :  25.00%
+  0 dB :  51.25%
+  5 dB :  64.17%
+ 10 dB :  72.22%
+ 15 dB :  74.17%
+ 20 dB :  75.69%
