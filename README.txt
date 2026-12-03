@@ -1,4 +1,4 @@
-SLOT 48 — Deep-learning modulation classification from IQ samples
+                          SLOT 48 — Deep-learning modulation classification from IQ samplesz
 
 Project objective
 -----------------
